@@ -52,6 +52,6 @@
 - Agency Loop is deterministic local evidence, not a live provider/client outcome.
 - Traditional whole-company P&L ownership is not claimed.
 - The candidate's final review and approval are recorded in `AI_USAGE.md` and the written answer.
-- No public repository was created or published as part of this audit.
+- The public artifact is published at `https://github.com/robertdevore/beat-claude-coo-009`. An isolated unauthenticated HTTPS clone passed all release tests, the official strict validator, PDF inspection, and live console checks.
 
 # READY TO SUBMIT
