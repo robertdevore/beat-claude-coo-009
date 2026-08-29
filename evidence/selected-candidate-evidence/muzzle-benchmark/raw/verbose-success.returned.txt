@@ -1,0 +1,13 @@
+
+Muzzle: verbose-success
+Runner:    bash
+
+Status:     success
+Exit code:  0
+Duration:   139ms
+
+Report:     .muzzle/reports/verbose-success-1787979765393-077e6ff2f84a418cbc2a9dcda108eb1e.md
+Log:        .muzzle/logs/verbose-success-1787979765393-077e6ff2f84a418cbc2a9dcda108eb1e.log
+
+Use --verbose for full output or --json for machine-readable format.
+

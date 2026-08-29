@@ -1,0 +1,13 @@
+
+Muzzle: lint-noisy
+Runner:    bash
+
+Status:     success
+Exit code:  0
+Duration:   88ms
+
+Report:     .muzzle/reports/lint-noisy-1787979768194-91df385622e54721b95a9f8548badfe0.md
+Log:        .muzzle/logs/lint-noisy-1787979768194-91df385622e54721b95a9f8548badfe0.log
+
+Use --verbose for full output or --json for machine-readable format.
+

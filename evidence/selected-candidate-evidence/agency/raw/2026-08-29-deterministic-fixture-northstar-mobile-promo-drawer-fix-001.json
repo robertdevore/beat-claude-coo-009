@@ -1,0 +1,58 @@
+{
+  "changed_files": [
+    "public/assets/css/cart.css",
+    "public/assets/js/cart.js"
+  ],
+  "commands": [],
+  "cost": {
+    "cache_cost": null,
+    "currency": "USD",
+    "input_cost": null,
+    "output_cost": null,
+    "total_cost": 0.84
+  },
+  "created_at": "2026-08-29T05:01:10Z",
+  "end_commit": "b93fc424b52b230316f5746f91a0ada6dee51b97",
+  "followups": [],
+  "git_dirty_end": true,
+  "git_dirty_start": false,
+  "id": "2026-08-29-deterministic-fixture-northstar-mobile-promo-drawer-fix-001",
+  "model": "deterministic-fixture",
+  "notes": [
+    {
+      "at": "2026-08-29T05:01:10Z",
+      "text": "Started from client request. Spec, Scout, Scent, and static agent-pack artifacts prepared."
+    },
+    {
+      "at": "2026-08-29T05:01:25Z",
+      "text": "Pre-fix Lens flow failed as expected, proving the fixture reproduces the client-visible bug."
+    },
+    {
+      "at": "2026-08-29T05:01:29Z",
+      "text": "Applied deterministic JS/CSS fix from fixed-overrides."
+    },
+    {
+      "at": "2026-08-29T05:01:31Z",
+      "text": "Eval suite attempted. See eval/results for machine-readable output."
+    },
+    {
+      "at": "2026-08-29T05:01:49Z",
+      "text": "Lens check, inspect, and proof flow completed. See lens/proof for walkthrough."
+    }
+  ],
+  "prompt_file": "/Users/robertdevore/2026/Kujolang/kujo-repos/kujo-workflows/agency-verified-fix-loop/.runs/20260829T050034Z/spec/agent-context.md",
+  "provider": "scripted",
+  "repo_path": ".",
+  "start_commit": "b93fc424b52b230316f5746f91a0ada6dee51b97",
+  "status": "pass",
+  "task_name": "Northstar mobile promo drawer fix",
+  "tests": [],
+  "updated_at": "2026-08-29T05:01:10Z",
+  "usage": {
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "input_tokens": 42000,
+    "output_tokens": 9000
+  },
+  "verdict": "Demo fix applied; Eval and Lens evidence attempted; review summary artifacts generated."
+}

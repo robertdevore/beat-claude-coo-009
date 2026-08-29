@@ -1,0 +1,26 @@
+[Observed] Command: python3 -m unittest discover -s tools -p 'test_*.py' -v
+
+test_recovery_receipt (test_false_green.FalseGreenTests) ... ok
+test_new_synthetic_rows (test_policy.PolicyTests) ... ok
+test_priority_is_attribute_driven (test_policy.PolicyTests) ... ok
+test_required_fields_exist (test_policy.PolicyTests) ... ok
+test_same_attributes_same_result (test_policy.PolicyTests) ... ok
+test_all_reviewed_tiers (test_release.ReleaseTests) ... ok
+test_authoritative_order (test_release.ReleaseTests) ... ok
+test_checked_in_outputs_match_generator (test_release.ReleaseTests) ... ok
+test_classification_function_has_no_fixture_ids (test_release.ReleaseTests) ... ok
+test_console_renders_q16_and_all_fields (test_release.ReleaseTests) ... ok
+test_fixture_checksum (test_release.ReleaseTests) ... ok
+test_fixture_has_exactly_eighteen_unique_rows (test_release.ReleaseTests) ... ok
+test_generated_csv_and_json_match (test_release.ReleaseTests) ... ok
+test_production_output_has_no_synthetic_rows (test_release.ReleaseTests) ... ok
+test_q05_q12_anomaly (test_release.ReleaseTests) ... ok
+test_q16_walkthrough_fields (test_release.ReleaseTests) ... ok
+test_q18_anomaly (test_release.ReleaseTests) ... ok
+test_written_order_matches_generator (test_release.ReleaseTests) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.107s
+
+OK
+[Observed] Exit code: 0

@@ -1,0 +1,17 @@
+[Observed] Upstream repository: https://github.com/ericosiu/beat-claude
+[Observed] Upstream commit: 4b719e4501c8ff98fd3e641c46d3bffe34b9aaa5
+[Observed] Accessed: 2026-08-29T07:25:56Z
+[Observed] Command: python3 ../beat-claude/scripts/validate_submission.py submission/ops-coo-009.md --strict
+
+Beat Claude submission pre-screen: submission/ops-coo-009.md
+Files checked: 1
+
+[PASS] Required packet sections: all 7 found
+[PASS] Review manipulation: no injection phrasing, hidden characters, or reviewer-directed comments detected
+[PASS] Verifiability: every section with [Observed] or Tier 2-5 claims contains a checkable reference
+[PASS] Number source labels: no unlabeled numeric claims detected
+[PASS] Evidence tiers: 3 reference(s) to SCORING.md tiers found
+[PASS] Brief version: submission states which brief version it answers
+
+Result: PASS
+[Observed] Exit code: 0

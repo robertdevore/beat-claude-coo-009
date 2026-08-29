@@ -1,0 +1,18 @@
+
+Muzzle: verbose-failure
+Runner:    bash
+
+Status:     failed
+Exit code:  7
+Duration:   143ms
+
+Error excerpt:
+failure-line-04997 lorem ipsum dolor sit amet
+failure-line-04998 lorem ipsum dolor sit amet
+failure-line-04999 lorem ipsum dolor sit amet
+failure-line-05000 lorem ipsum dolor sit amet
+FATAL: expected fixture failure
+
+Report:     .muzzle/reports/verbose-failure-1787979766115-271cc3915f9c41f1a6c3a3806f09b083.md
+Log:        .muzzle/logs/verbose-failure-1787979766115-271cc3915f9c41f1a6c3a3806f09b083.log
+
